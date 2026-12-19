@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" fill="none">
+  <defs>
+    <clipPath id="goalsClip"><rect x="1" y="1" width="838" height="228" rx="18" /></clipPath>
+    <linearGradient id="goalsBg" x1="0" y1="0" x2="840" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#130B24" />
+      <stop offset="52%" stop-color="#201032" />
+      <stop offset="100%" stop-color="#2A1436" />
+    </linearGradient>
+    <linearGradient id="goalsBorder" x1="0" y1="0" x2="840" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#F9A8D4" stop-opacity="0.8" />
+      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.8" />
+    </linearGradient>
+    <linearGradient id="leftStroke" x1="28" y1="24" x2="408" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="rightStroke" x1="432" y1="24" x2="812" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F9A8D4" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.42" />
+    </linearGradient>
+    <filter id="goalsBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="52" />
+    </filter>
+  </defs>
+  <g clip-path="url(#goalsClip)">
+    <rect x="0" y="0" width="840" height="230" fill="url(#goalsBg)" />
+    <circle cx="130" cy="35" r="155" fill="#A855F7" fill-opacity="0.38" filter="url(#goalsBlur)" />
+    <circle cx="430" cy="195" r="150" fill="#EC4899" fill-opacity="0.30" filter="url(#goalsBlur)" />
+    <circle cx="740" cy="45" r="145" fill="#FFFFFF" fill-opacity="0.18" filter="url(#goalsBlur)" />
+  </g>
+  <rect x="1" y="1" width="838" height="228" rx="18" stroke="url(#goalsBorder)" stroke-width="1.4" />
+  <rect x="28" y="24" width="380" height="182" rx="14" fill="#FFFFFF" fill-opacity="0.055" stroke="url(#leftStroke)" stroke-width="1" />
+  <text x="50" y="54" fill="#FBCFE8" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">◆  CURRENTLY WORKING ON</text>
+  <line x1="50" y1="68" x2="386" y2="68" stroke="#F472B6" stroke-opacity="0.25" stroke-width="1" />
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#F5E8FF">
+    <circle cx="52" cy="90.0" r="3" fill="#C084FC" />
+    <text x="66" y="94.0">Developing NOCTURNE, a chatbot-driven</text>
+    <text x="66" y="113.0">interactive narrative game prototype</text>
+    <circle cx="52" cy="142.0" r="3" fill="#F472B6" />
+    <text x="66" y="146.0">Exploring AI &amp; LLM Agent workflows and</text>
+    <text x="66" y="165.0">applied ML pipelines</text>
+  </g>
+  <rect x="432" y="24" width="380" height="182" rx="14" fill="#FFFFFF" fill-opacity="0.055" stroke="url(#rightStroke)" stroke-width="1" />
+  <text x="454" y="54" fill="#FFFFFF" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">◇  GOALS &amp; DIRECTION</text>
+  <line x1="454" y1="68" x2="790" y2="68" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1" />
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#F5E8FF">
+    <circle cx="456" cy="90.0" r="3" fill="#F9A8D4" />
+    <text x="470" y="94.0">Deepen knowledge in machine learning,</text>
+    <text x="470" y="113.0">cloud computing, and AI systems</text>
+    <circle cx="456" cy="142.0" r="3" fill="#FFFFFF" />
+    <text x="470" y="146.0">Build clean, reproducible, and impactful</text>
+    <text x="470" y="165.0">real-world projects</text>
+  </g>
+</svg>

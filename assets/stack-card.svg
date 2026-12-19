@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" fill="none">
+  <defs>
+    <clipPath id="cardClip"><rect x="1" y="1" width="838" height="206" rx="18" /></clipPath>
+    <linearGradient id="bgBase" x1="0" y1="0" x2="840" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#130B24" />
+      <stop offset="52%" stop-color="#201032" />
+      <stop offset="100%" stop-color="#2A1436" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="840" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.8" />
+      <stop offset="48%" stop-color="#F9A8D4" stop-opacity="0.8" />
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.8" />
+    </linearGradient>
+    <filter id="blurBig" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="54" />
+    </filter>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="840" height="208" fill="url(#bgBase)" />
+    <circle cx="115" cy="40" r="165" fill="#A855F7" fill-opacity="0.38" filter="url(#blurBig)" />
+    <circle cx="445" cy="104" r="160" fill="#EC4899" fill-opacity="0.30" filter="url(#blurBig)" />
+    <circle cx="755" cy="168" r="155" fill="#FFFFFF" fill-opacity="0.18" filter="url(#blurBig)" />
+  </g>
+  <rect x="1" y="1" width="838" height="206" rx="18" stroke="url(#borderGrad)" stroke-width="1.4" />
+  <rect x="28.0" y="22.0" width="292.0" height="74.0" rx="13" fill="#FFFFFF" fill-opacity="0.055" stroke="#C084FC" stroke-opacity="0.34" stroke-width="1" />
+  <circle cx="46.0" cy="42.0" r="3.2" fill="#C084FC" />
+  <text x="57.0" y="46.0" fill="#E9D5FF" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">LANGUAGES</text>
+  <g font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="600" fill="#FFFFFF">
+    <rect x="44.0" y="60.0" width="71.2" height="25" rx="12.5" fill="#C084FC" fill-opacity="0.15" stroke="#C084FC" stroke-opacity="0.48" />
+    <circle cx="56.0" cy="72.5" r="2.5" fill="#E9D5FF" />
+    <text x="65.0" y="76.5">Python</text>
+    <rect x="123.2" y="60.0" width="49.6" height="25" rx="12.5" fill="#C084FC" fill-opacity="0.15" stroke="#C084FC" stroke-opacity="0.48" />
+    <circle cx="135.2" cy="72.5" r="2.5" fill="#E9D5FF" />
+    <text x="144.2" y="76.5">C++</text>
+    <rect x="180.8" y="60.0" width="56.8" height="25" rx="12.5" fill="#C084FC" fill-opacity="0.15" stroke="#C084FC" stroke-opacity="0.48" />
+    <circle cx="192.8" cy="72.5" r="2.5" fill="#E9D5FF" />
+    <text x="201.8" y="76.5">Java</text>
+    <rect x="245.6" y="60.0" width="56.8" height="25" rx="12.5" fill="#C084FC" fill-opacity="0.15" stroke="#C084FC" stroke-opacity="0.48" />
+    <circle cx="257.6" cy="72.5" r="2.5" fill="#E9D5FF" />
+    <text x="266.6" y="76.5">CSS3</text>
+  </g>
+
+  <rect x="336.0" y="22.0" width="476.0" height="74.0" rx="13" fill="#FFFFFF" fill-opacity="0.055" stroke="#F472B6" stroke-opacity="0.34" stroke-width="1" />
+  <circle cx="354.0" cy="42.0" r="3.2" fill="#F472B6" />
+  <text x="365.0" y="46.0" fill="#FBCFE8" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">AI &amp; LLM STACK</text>
+  <g font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="600" fill="#FFFFFF">
+    <rect x="352.0" y="60.0" width="71.2" height="25" rx="12.5" fill="#F472B6" fill-opacity="0.15" stroke="#F472B6" stroke-opacity="0.48" />
+    <circle cx="364.0" cy="72.5" r="2.5" fill="#FBCFE8" />
+    <text x="373.0" y="76.5">Ollama</text>
+    <rect x="431.2" y="60.0" width="92.8" height="25" rx="12.5" fill="#F472B6" fill-opacity="0.15" stroke="#F472B6" stroke-opacity="0.48" />
+    <circle cx="443.2" cy="72.5" r="2.5" fill="#FBCFE8" />
+    <text x="452.2" y="76.5">LangChain</text>
+    <rect x="532.0" y="60.0" width="92.8" height="25" rx="12.5" fill="#F472B6" fill-opacity="0.15" stroke="#F472B6" stroke-opacity="0.48" />
+    <circle cx="544.0" cy="72.5" r="2.5" fill="#FBCFE8" />
+    <text x="553.0" y="76.5">LangGraph</text>
+    <rect x="632.8" y="60.0" width="49.6" height="25" rx="12.5" fill="#F472B6" fill-opacity="0.15" stroke="#F472B6" stroke-opacity="0.48" />
+    <circle cx="644.8" cy="72.5" r="2.5" fill="#FBCFE8" />
+    <text x="653.8" y="76.5">RAG</text>
+    <rect x="690.4" y="60.0" width="92.8" height="25" rx="12.5" fill="#F472B6" fill-opacity="0.15" stroke="#F472B6" stroke-opacity="0.48" />
+    <circle cx="702.4" cy="72.5" r="2.5" fill="#FBCFE8" />
+    <text x="711.4" y="76.5">AI Agents</text>
+  </g>
+
+  <rect x="28.0" y="112.0" width="476.0" height="74.0" rx="13" fill="#FFFFFF" fill-opacity="0.055" stroke="#F9A8D4" stroke-opacity="0.34" stroke-width="1" />
+  <circle cx="46.0" cy="132.0" r="3.2" fill="#F9A8D4" />
+  <text x="57.0" y="136.0" fill="#FCE7F3" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">WEB &amp; DATABASE</text>
+  <g font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="600" fill="#FFFFFF">
+    <rect x="44.0" y="150.0" width="64.0" height="25" rx="12.5" fill="#F9A8D4" fill-opacity="0.15" stroke="#F9A8D4" stroke-opacity="0.48" />
+    <circle cx="56.0" cy="162.5" r="2.5" fill="#FCE7F3" />
+    <text x="65.0" y="166.5">React</text>
+    <rect x="116.0" y="150.0" width="78.4" height="25" rx="12.5" fill="#F9A8D4" fill-opacity="0.15" stroke="#F9A8D4" stroke-opacity="0.48" />
+    <circle cx="128.0" cy="162.5" r="2.5" fill="#FCE7F3" />
+    <text x="137.0" y="166.5">Node.js</text>
+    <rect x="202.4" y="150.0" width="100.0" height="25" rx="12.5" fill="#F9A8D4" fill-opacity="0.15" stroke="#F9A8D4" stroke-opacity="0.48" />
+    <circle cx="214.4" cy="162.5" r="2.5" fill="#FCE7F3" />
+    <text x="223.4" y="166.5">PostgreSQL</text>
+  </g>
+
+  <rect x="520.0" y="112.0" width="292.0" height="74.0" rx="13" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1" />
+  <circle cx="538.0" cy="132.0" r="3.2" fill="#FFFFFF" />
+  <text x="549.0" y="136.0" fill="#FFFFFF" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">DEVOPS &amp; TOOLS</text>
+  <g font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="600" fill="#FFFFFF">
+    <rect x="536.0" y="150.0" width="71.2" height="25" rx="12.5" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.48" />
+    <circle cx="548.0" cy="162.5" r="2.5" fill="#FFFFFF" />
+    <text x="557.0" y="166.5">Docker</text>
+    <rect x="615.2" y="150.0" width="49.6" height="25" rx="12.5" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.48" />
+    <circle cx="627.2" cy="162.5" r="2.5" fill="#FFFFFF" />
+    <text x="636.2" y="166.5">Git</text>
+  </g>
+</svg>

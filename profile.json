@@ -1,0 +1,63 @@
+{
+  "banner": {
+    "gif": "assets/fish-clock-water.gif"
+  },
+  "about": {
+    "intro": "Second-year IT student at the University of Science and Education – The University of Da Nang",
+    "gif": "assets/flower.gif",
+    "bio": "I focus on Python, C/C++, data analysis, and applied AI—spanning AI Agents as well as reproducible, explainable machine learning. Beyond educational tools and coursework, I also build interactive web experiments and chatbot-driven narrative game prototypes."
+  },
+  "stack": [
+    {
+      "title": "LANGUAGES",
+      "accent": "#C084FC",
+      "text": "#E9D5FF",
+      "items": ["Python", "C++", "Java", "CSS3"]
+    },
+    {
+      "title": "AI & LLM STACK",
+      "accent": "#F472B6",
+      "text": "#FBCFE8",
+      "items": ["Ollama", "LangChain", "LangGraph", "RAG", "AI Agents"]
+    },
+    {
+      "title": "WEB & DATABASE",
+      "accent": "#F9A8D4",
+      "text": "#FCE7F3",
+      "items": ["React", "Node.js", "PostgreSQL"]
+    },
+    {
+      "title": "DEVOPS & TOOLS",
+      "accent": "#FFFFFF",
+      "text": "#FFFFFF",
+      "items": ["Docker", "Git"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "htmren",
+      "desc": ["Personal GitHub profile hub with", "automated SVG cards & 3D skyline."],
+      "tags": ["python", "svg", "github-actions"],
+      "percent": 100,
+      "stars": "0",
+      "updated": "updated today",
+      "dot": "#F472B6"
+    }
+  ],
+  "goals": {
+    "left_title": "◆  CURRENTLY WORKING ON",
+    "left_items": [
+      { "text": "Developing NOCTURNE, a chatbot-driven interactive narrative game prototype", "dot": "#C084FC" },
+      { "text": "Exploring AI & LLM Agent workflows and applied ML pipelines", "dot": "#F472B6" }
+    ],
+    "right_title": "◇  GOALS & DIRECTION",
+    "right_items": [
+      { "text": "Deepen knowledge in machine learning, cloud computing, and AI systems", "dot": "#F9A8D4" },
+      { "text": "Build clean, reproducible, and impactful real-world projects", "dot": "#FFFFFF" }
+    ]
+  },
+  "contrib_city": {
+    "username": "htmren",
+    "weeks": 53
+  }
+}
