@@ -42,9 +42,9 @@
 
   <!-- Top-Left: Main Stats -->
   <text x="34" y="40" fill="#FBCFE8" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2">CONTRIBUTION CITY</text>
-  <text x="34" y="78" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="800">27</text>
+  <text x="34" y="78" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="800">28</text>
   <text x="94" y="75" fill="#F5E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5">contributions in the last year</text>
-  <text x="34" y="100" fill="#E9D5FF" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5">9 active days  ·  Busiest day: 6</text>
+  <text x="34" y="100" fill="#E9D5FF" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5">10 active days  ·  Busiest day: 6</text>
 
   <!-- Top-Right: Compact Handle & Legend -->
   <text x="806" y="40" text-anchor="end" fill="#F9A8D4" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="12" font-weight="700">@htmren</text>
@@ -221,7 +221,7 @@
     <g><polygon points="88.0,199.5 98.8,199.5 98.8,203.0 88.0,203.0" fill="#1D1030" /><polygon points="98.8,199.5 102.0,195.1 102.0,198.6 98.8,203.0" fill="#140A22" /><polygon points="88.0,199.5 91.2,195.1 102.0,195.1 98.8,199.5" fill="#2A1742" /></g>
     <g><polygon points="74.4,199.5 85.2,199.5 85.2,203.0 74.4,203.0" fill="#1D1030" /><polygon points="85.2,199.5 88.4,195.1 88.4,198.6 85.2,203.0" fill="#140A22" /><polygon points="74.4,199.5 77.6,195.1 88.4,195.1 85.2,199.5" fill="#2A1742" /></g>
     <g><polygon points="60.8,199.5 71.6,199.5 71.6,203.0 60.8,203.0" fill="#1D1030" /><polygon points="71.6,199.5 74.8,195.1 74.8,198.6 71.6,203.0" fill="#140A22" /><polygon points="60.8,199.5 64.0,195.1 74.8,195.1 71.6,199.5" fill="#2A1742" /></g>
-    <g><polygon points="763.6,214.0 774.4,214.0 774.4,217.5 763.6,217.5" fill="#1D1030" /><polygon points="774.4,214.0 777.6,209.6 777.6,213.1 774.4,217.5" fill="#140A22" /><polygon points="763.6,214.0 766.8,209.6 777.6,209.6 774.4,214.0" fill="#2A1742" /></g>
+    <g class="b" style="transform-origin:769.0px 217.5px;animation-delay:2.32s"><polygon points="763.6,196.4 774.4,196.4 774.4,217.5 763.6,217.5" fill="#7E22CE" /><polygon points="774.4,196.4 777.6,192.0 777.6,213.1 774.4,217.5" fill="#581C87" /><polygon points="763.6,196.4 766.8,192.0 777.6,192.0 774.4,196.4" fill="#A855F7" /></g>
     <g><polygon points="750.0,214.0 760.8,214.0 760.8,217.5 750.0,217.5" fill="#1D1030" /><polygon points="760.8,214.0 764.0,209.6 764.0,213.1 760.8,217.5" fill="#140A22" /><polygon points="750.0,214.0 753.2,209.6 764.0,209.6 760.8,214.0" fill="#2A1742" /></g>
     <g><polygon points="736.4,214.0 747.2,214.0 747.2,217.5 736.4,217.5" fill="#1D1030" /><polygon points="747.2,214.0 750.4,209.6 750.4,213.1 747.2,217.5" fill="#140A22" /><polygon points="736.4,214.0 739.6,209.6 750.4,209.6 747.2,214.0" fill="#2A1742" /></g>
     <g><polygon points="722.9,214.0 733.6,214.0 733.6,217.5 722.9,217.5" fill="#1D1030" /><polygon points="733.6,214.0 736.8,209.6 736.8,213.1 733.6,217.5" fill="#140A22" /><polygon points="722.9,214.0 726.1,209.6 736.8,209.6 733.6,214.0" fill="#2A1742" /></g>
